@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Resume Builder</h1>
+        <p>Create Your Professional Resume </p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+
+            <h2>Enter Your Details</h2>
+
+            <form id="resumeForm">
+
+                <h3>Personal Information</h3>
+
+                <label for="name">Full name *</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email *</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter phone number">
+
+                <label for="address">Address</label>
+                <input type="text" id="address" placeholder="Enter your address">
+
+                <h3>Career Objective</h3>
+
+                <textarea id="objective" placeholder="Write your career objective"></textarea>
+
+                <h3>Education</h3>
+
+                <label for="degree">Degree / Course</label>
+                <input type="text" id="degree" placeholder="B.Tech Computer Engineering">
+
+                <label for="college">College Name</label>
+                <input type="text" id="college" placeholder="Enter college name">
+
+                <label for="year">Passing Year</label>
+                <input type="text" id="year" placeholder="2028">
+
+                <h3>Technical Skills</h3>
+
+                <label for="skills">Skills (Separate with commas)</label>
+                <textarea id="skills" placeholder="HTML, CSS, JavaScript"></textarea>
+
+                <h3>Project Details</h3>
+
+                <!-- Project ke boxes yahan JavaScript banayegi -->
+                <div id="projectList"></div>
+
+                <button type="button" id="addProjectBtn" class="add-btn">+ Add Another Project</button>
+
+                <h3>Certifications</h3>
+
+                <textarea id="certificate" placeholder="Enter your certifications"></textarea>
+
+                <button type="submit">Update Resume</button>
+
+                <button type="button" id="downloadBtn">Download PDF</button>
+
+                <button type="button" id="clearBtn" class="add-btn">Clear All</button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+
+
+        <section class="preview-section">
+
+            <h2>Live Resume Preview</h2>
+
+            <div id="resume">
+
+                <div class="resume-header">
+
+                    <h1 id="showName">Your Name</h1>
+
+                    <p id="showContact"></p>
+                    <p id="showAddress"></p>
+
+                </div>
+
+                <div class="resume-content">
+
+                    <div class="resume-part" id="objectiveSection">
+                        <h3>Career Objective</h3>
+                        <p id="showObjective"></p>
+                    </div>
+
+                    <div class="resume-part" id="educationSection">
+                        <h3>Education</h3>
+                        <p id="showDegree"></p>
+                        <p id="showCollege"></p>
+                        <p id="showYear"></p>
+                    </div>
+
+                    <div class="resume-part" id="skillsSection">
+                        <h3>Technical Skills</h3>
+                        <ul id="showSkills"></ul>
+                    </div>
+
+                    <div class="resume-part" id="projectSection">
+                        <h3>Projects</h3>
+                        <div id="showProjects"></div>
+                    </div>
+
+                    <div class="resume-part" id="certificateSection">
+                        <h3>Certifications</h3>
+                        <p id="showCertificate"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

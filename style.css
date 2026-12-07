@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background: #f5bfd5;
+    color: #873b60;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+/* Main Layout */
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 25px;
+    align-items: start;
+}
+
+.form-section,
+.preview-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #a04470;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #a04470;
+    margin: 20px 0 12px;
+}
+
+/* Form */
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5b5ca;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #c45d8d;
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px;
+    background: #c45d8d;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a04470;
+}
+
+/* Add / Clear / Remove buttons (halka style) */
+
+.add-btn,
+.remove-btn {
+    background: white;
+    color: #c45d8d;
+    border: 1px solid #c45d8d;
+}
+
+.add-btn:hover,
+.remove-btn:hover {
+    background: #fde8f1;
+}
+
+.remove-btn {
+    padding: 9px;
+    font-size: 13px;
+}
+
+button:focus-visible {
+    outline: 2px solid #a04470;
+    outline-offset: 2px;
+}
+
+#message {
+    color: #a04470;
+    margin-top: 12px;
+}
+
+/* Project boxes (form me) */
+
+.project-box {
+    border: 1px solid #e5b5ca;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.project-box h4 {
+    color: #a04470;
+}
+
+/* Resume */
+
+#resume {
+    background: white;
+    border: 1px solid #eee;
+    padding: 30px;
+    min-height: 700px;
+    overflow-wrap: anywhere;
+}
+
+.resume-header {
+    text-align: center;
+    border-bottom: 2px solid #c45d8d;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+}
+
+.resume-header h1 {
+    color: #a04470;
+    margin-bottom: 10px;
+}
+
+.resume-header p {
+    margin: 5px;
+    font-size: 13px;
+}
+
+.resume-part {
+    margin-bottom: 22px;
+}
+
+.resume-part h3 {
+    border-bottom: 1px solid #e7b6cb;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+}
+
+.resume-part h4 {
+    margin: 8px 0 4px;
+    font-size: 15px;
+}
+
+.resume-part p,
+.resume-part li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Enter dabane par nayi line dikhe */
+.resume-part p {
+    white-space: pre-line;
+}
+
+.resume-part ul {
+    padding-left: 22px;
+}
+
+/* Hide Empty Sections */
+
+.hidden {
+    display: none;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #873b60;
+}
+
+/* Mobile Design */
+
+@media screen and (max-width: 800px) {
+
+    .container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .form-section,
+    .preview-section {
+        padding: 18px;
+    }
+
+    #resume {
+        padding: 20px;
+    }
+}
+
+/* PDF Design */
+
+@page {
+    size: A4;
+    margin: 15mm;
+}
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    header,
+    footer,
+    .form-section,
+    .preview-section > h2 {
+        display: none !important;
+    }
+
+    .container {
+        display: block;
+        padding: 0;
+    }
+
+    .preview-section {
+        padding: 0;
+        box-shadow: none;
+    }
+
+    #resume {
+        border: none;
+        padding: 0;
+        min-height: auto;
+    }
+
+    .resume-part {
+        break-inside: avoid;
+    }
+}
